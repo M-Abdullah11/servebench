@@ -1,0 +1,15 @@
+# Core
+vllm                 # newest wheels need CUDA 13 / driver >= 580; on older drivers use:
+                     # uv pip install "vllm==0.32.0" --extra-index-url https://wheels.vllm.ai/0.32.0/cu129 --torch-backend=cu129
+transformers
+accelerate
+bitsandbytes
+datasets
+nvidia-ml-py         # NVML: device-wide GPU memory
+requests
+
+# Analysis and tests
+numpy
+pandas
+matplotlib
+pytest
